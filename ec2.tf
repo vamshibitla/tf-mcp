@@ -39,6 +39,6 @@ resource "aws_instance" "web" {
   vpc_security_group_ids = [aws_security_group.web.id]
 
   tags = {
-    Name = "tf-mcp-web"
+    Name = "vamsi"
   }
 }
